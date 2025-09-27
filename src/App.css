@@ -1,0 +1,71 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding-top: 40px;
+  transition: background 1s ease;
+  color: #fff;
+}
+
+/* Backgrounds */
+.clear-bg {
+  background: linear-gradient(to top, #fceabb, #f8b500);
+}
+
+.clouds-bg {
+  background: linear-gradient(to top, #d7d2cc, #304352);
+}
+
+.rain-bg {
+  background: linear-gradient(to top, #2c3e50, #3498db);
+}
+
+.snow-bg {
+  background: linear-gradient(to top, #83a4d4, #b6fbff);
+}
+
+.storm-bg {
+  background: linear-gradient(to top, #232526, #414345);
+}
+
+.default-bg {
+  background: linear-gradient(to top, #bdc3c7, #2c3e50);
+}
+
+/* Search Bar */
+.search {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 220px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Weather Card */
+.weather-card {
+  margin-top: 30px;
+  padding: 25px;
+  display: inline-block;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.5);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
